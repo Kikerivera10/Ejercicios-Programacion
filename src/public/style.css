@@ -1,0 +1,127 @@
+/* src/public/style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1 {
+    color: #0056b3;
+    border-bottom: 2px solid #0056b3;
+    padding-bottom: 5px;
+}
+
+h2 {
+    color: #3399ff;
+}
+
+p {
+    line-height: 1.6;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+button {
+    background-color: #175f28;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #08210e;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #e9ecef;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-left: 5px solid #007bff;
+    border-radius: 4px;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.contenedor_principal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    height: 100vh;
+}
+.formulario_animal{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+}
+.input_animal{
+    margin: 0px;
+    padding: 10px;
+    border: 2px solid #0056b3;
+    border-radius: 5px;
+    transition: 0.3s;
+    width: 100%;
+}
+.input_animal:hover{
+    background-color: #0057b32a;
+}
+
+.boton_animal{
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+    width: 100%;
+}
+.contenedor_autor{
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: #0056b3;
+}
+
+.contenedor_resultado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: auto;
+}
+
+.contenedor_resultado_animal{
+    padding: 10px 20px;
+    background-color: #e9ecef;
+    border-radius: 20px;
+}
+.contenedor_peliculas{
+    display: flex;
+    height: 100vh;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "sd-1-ejercicios",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Ejercicios con Node.js y TypeScript.",
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21"
+  }
+}

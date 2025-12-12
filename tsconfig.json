@@ -1,0 +1,23 @@
+{
+  // Configuración del compilador de TypeScript
+  "compilerOptions": {
+    // Especifica el módulo de destino para el código generado (Node.js utiliza CommonJS)
+    "module": "CommonJS",
+    // Especifica el destino de la versión de ECMAScript
+    "target": "ES2020",
+    // Habilita todas las funciones de verificación de tipo estrictas
+    "strict": true,
+    // Carpeta raíz donde se encuentra el código fuente
+    "rootDir": "./src",
+    // Carpeta donde se guardará el código JavaScript compilado
+    "outDir": "./dist",
+    // Permite importar módulos CommonJS de la forma 'import x from "y"'
+    "esModuleInterop": true,
+    // Resuelve módulos usando el algoritmo de Node.js
+    "moduleResolution": "node",
+    // Incluye información sobre los archivos .d.ts de @types
+    "skipLibCheck": true
+  },
+  // Archivos a incluir en la compilación
+  "include": ["src/**/*"]
+}

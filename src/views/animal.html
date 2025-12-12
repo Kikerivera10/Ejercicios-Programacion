@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1: Animal Favorito</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="contenedor_resultado">
+        <h1>Ejercicio 1: Resultado del Animal</h1>
+        <div class="contenedor_resultado_animal">
+            <p>Tu animal favorito es: <strong id="animal-nombre">Cargando...</strong></p>
+        </div>
+        <p><a href="/">Volver al inicio</a></p>
+    </div>
+
+    <script>
+        // Obtiene la parte de la URL con los parámetros
+        const params = new URLSearchParams(window.location.search);
+        // Obtiene el valor del parámetro 'nombre'
+        const animal = params.get('nombre');
+
+        // DOCUMENTACIÓN: Muestra el nombre del animal en la página si existe.
+        if (animal) {
+            document.getElementById('animal-nombre').textContent = decodeURIComponent(animal);
+        } else {
+            document.getElementById('animal-nombre').textContent = 'No se especificó un animal.';
+        }
+    </script>
+</body>
+
+</html>
